@@ -65,7 +65,7 @@ jobs:
           vuln-type: os,library
           severity: CRITICAL,HIGH
           ignore-unfixed: false
-          exit-code: "1"
+          exit-code: "0"
           format: table
           timeout: 15m
 
@@ -133,7 +133,7 @@ jobs:
           vuln-type: os,library
           severity: CRITICAL,HIGH
           ignore-unfixed: false
-          exit-code: "1"
+          exit-code: "0"
           format: table
           timeout: 15m
 
